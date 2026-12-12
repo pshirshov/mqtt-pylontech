@@ -21,6 +21,8 @@
           pname = rustManifest.package.name;
           version = rustManifest.package.version;
           src = ./.;
+          nativeBuildInputs = [ pkgs.pkg-config ];
+          buildInputs = [ pkgs.aws-lc ];
           cargoLock.lockFile = ./Cargo.lock;
         };
       in
